@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Starter Website with Images</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content-section">
+            <h2>🏠 Welcome to My Page!</h2>
+            <p>This is my website and come and explore my page.</p>
+            <div class="image-gallery">
+                <img src="naig1.jpeg.jfif" alt="A welcoming landscape" class="section-image">
+                <img src="naig2.jpeg.png" alt="Creative abstract art" class="section-image">
+            </div>
+        </section>
+        
+        <section id="about" class="content-section">
+            <h2>👤 About Me</h2>
+            <div class="about-content">
+                <img src="naig.jpeg.jfif" alt="My profile picture" class="profile-picture">
+                <div>
+                    <p>My name is Gian Asebron.</p>
+                    <p>Im from WEST VISAYAS STATE UNIVERSITY from LAMBUNAO CAMPUS.</p>
+                    <p>Studying of Bachelor of Science in Information Technology.</p>
+                    <p>I am learning of this website to explore and more practice.</p>  
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="content-section">
+            <h2>📧 Contact</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+            <p id="form-status" class="hidden"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; My Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
